@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699935965136",
+    "project_id": "food-ordering-1b053",
+    "storage_bucket": "food-ordering-1b053.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699935965136:android:d6a6b46501230aacbfc3d5",
+        "android_client_info": {
+          "package_name": "com.example.prac_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQS7hbPZKOS-FUxyDcW3oUUGDG5MkJlRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
